@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportStat — Аналитика и Винрейт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">Sport<span>Stat</span></div>
+            <ul class="nav-list">
+                <li><a href="#matches">Матчи</a></li>
+                <li><a href="#predictions">Прогнозы</a></li>
+                <li><a href="#stats">Статистика</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <div class="container banner-content">
+                <h1>Спортивная Аналитика</h1>
+                <p>Точные расчеты проходимости в процентах</p>
+                <a href="#predictions" class="btn">Посмотреть прогнозы</a>
+            </div>
+        </section>
+
+        <section id="matches" class="section">
+            <div class="container">
+                <h2 class="section-title">Последние результаты</h2>
+                <table class="stat-table">
+                    <thead>
+                        <tr>
+                            <th>Событие</th>
+                            <th>Статус</th>
+                            <th>Точность (%)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Реал Мадрид — Барселона</td>
+                            <td class="status-win">Зашло</td>
+                            <td>85%</td>
+                        </tr>
+                        <tr>
+                            <td>Милан — Интер</td>
+                            <td class="status-fail">Не зашло</td>
+                            <td>62%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="predictions" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Актуальные прогнозы</h2>
+                <div class="predictions-grid">
+                    <div class="prediction-card">
+                        <div class="card-header">Футбол | АПЛ</div>
+                        <div class="card-body">
+                            <p class="match-name">Ливерпуль — Челси</p>
+                            <div class="win-chance">
+                                <span>Вероятность:</span>
+                                <span class="pct">78%</span>
+                            </div>
+                            <div class="progress-bar"><div class="fill" style="width: 78%;"></div></div>
+                        </div>
+                    </div>
+                    <div class="prediction-card">
+                        <div class="card-header">Баскетбол | NBA</div>
+                        <div class="card-body">
+                            <p class="match-name">Лейкерс — Голден Стэйт</p>
+                            <div class="win-chance">
+                                <span>Вероятность:</span>
+                                <span class="pct">54%</span>
+                            </div>
+                            <div class="progress-bar"><div class="fill" style="width: 54%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="section">
+            <div class="container">
+                <h2 class="section-title">Мой Винрейт</h2>
+                <div class="stats-flex">
+                    <div class="stat-box">
+                        <span class="stat-value">72%</span>
+                        <span class="stat-label">Общий успех</span>
+                    </div>
+                    <div class="stat-box">
+                        <span class="stat-value">124</span>
+                        <span class="stat-label">Всего анализов</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <div class="container">
+                <h2>Получать новые отчеты</h2>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Введите ваш email" required>
+                    <button type="submit" class="btn">Подписаться</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 SportStat Analytics. Код соответствует W3C стандартам.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
